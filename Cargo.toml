@@ -1,0 +1,12 @@
+[package]
+name = "upmac"
+version = "0.3.0"
+edition = "2024"
+description = "Lightweight native macOS updater for non-App Store applications (Sparkle, Homebrew Cask, GitHub Releases)"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
